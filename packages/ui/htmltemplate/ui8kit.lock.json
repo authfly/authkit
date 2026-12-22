@@ -1,0 +1,248 @@
+{
+  "lockVersion": 2,
+  "cli": "3.7.3",
+  "items": {
+    "npm:@ui8kit/registry|htmltemplate|box": {
+      "name": "box",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/box.go": "e9aae1894c4c32d8f8f5c284d31f6042d5cee9478cf5e658cd012e217ef1bb58",
+        "ui/box/box.html": "013fa0f80e9b704ac06f7f60cb71ee862812e9136a7f0cf61d814bc4c8e22914"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|button": {
+      "name": "button",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/button.go": "ea442f32a022d77bc89899bb10e91866c92b273cf6bd80a7de140e40cd5d4b8e",
+        "ui/button/button.html": "fd87307cfcefd0731061aa37e2f2a2a6a81ae474c4419075bd4bec197fa56b1e"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|checkbox": {
+      "name": "checkbox",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/checkbox.go": "95f8ac1440aefa15cfc02de6987287c475e33214d55de007a1d06a6f31712b63",
+        "ui/checkbox/checkbox.html": "ad5bc12efb2e9c1b385c573e2aa60e15eee1541fa3939f3e7637142e4234375f"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|dialog": {
+      "name": "dialog",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/dialog.go": "be02fb52c70c5d763ff6ac89e4df39f639a485346dd2f098eda57a04a7aec36b",
+        "ui/dialog/dialog.html": "03e8a65c18dc137f70f71a9ed91a03798511eb32951734bdbd37aa8a2386e1af"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|disclosure": {
+      "name": "disclosure",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/disclosure.go": "0c4615c4ae31edae80b70832dc7e17969e8d1d66cebea18a3b3763a2406490fa",
+        "ui/disclosure/disclosure.html": "700383e229d6e30eddd5cb3f7cc599a48899f6624df3b3a4ca14fbf123c4059a",
+        "ui/disclosure/summary.html": "1a5743187b098f1a03f1fc1310e5185ce4d264462497bb14bb717626cc4ba55f"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|form": {
+      "name": "form",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/form.go": "405751ef1a640ada8f9ca45d769f3bf384581fce348bb7e2119e853ff6e917de",
+        "ui/form/form.html": "99b455b7e064f04ae73a978dc77972e659f6991d06e281b79e7c63b55e8ca05e"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|icon": {
+      "name": "icon",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/icon.go": "3e39fe5965d9c769a16ec93df7ee2de00c502d09a3c704ea1a0bc8eb1330e8da",
+        "ui/icon/icon.html": "ceef0290dba3097fbe78d32fbfc238a180ae85b169f1a4d93e3c29364cf27750",
+        "ui/icon/icon.variants.json": "3411086ff914c3d68ed81fa575f1ae22b6b5202198d505de4c1abf1509d8904a"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|image": {
+      "name": "image",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/image.go": "a21ef7554a2e6f7a228e71de822af0eb517bc9ce5960fc37189db6735d7a4e50",
+        "ui/image/image.html": "85657ab13f398e01f18e3cb6796cdb54d0457e4debbe2f495523b3882f4fdd16",
+        "ui/image/picture.html": "3db90c43cf3e440bdd4af4b28680a02e07b0a0e04235416e2d86c6a6e17c5b7c",
+        "ui/image/source.html": "d57f48be964c114af165c0d226f2b3555ced28685c382b75933d76fdc14ca143"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|input": {
+      "name": "input",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/input.go": "f653f2602727cad172307c216cbe31f2abd81c74a2487e1b63e467f3e119a4f7",
+        "ui/input/input.html": "f708afbea9a1400088360a9b387d0fb3d2b2ba6dd89b5edd0ffd46b0575bcbc3"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|label": {
+      "name": "label",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/label.go": "e408b4d57360eff386ddf30adebce62455bb0c7be9952b463e305e482c67f4b8",
+        "ui/label/label.html": "28d26a8f3a432e1a868ea29e2df73297b070d259854cfb63748f03378bc295b4"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|link": {
+      "name": "link",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/link.go": "51522c55cb538af1e5ec8ba85f2766c38e628ab324d88d143a1da76abf21b4ff",
+        "ui/link/link.html": "ae3451e88cbb5e28cb56374b70d92b0103969c0d4d91aa41c459bd74cbf09dd4"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|meter": {
+      "name": "meter",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/meter.go": "25ea92ac8f185b80aff6fb06600e420ccded601679f22b8e1e331fe3cd19f785",
+        "ui/meter/meter.html": "65eb22efe1d5bd7cd6fc7dc1f97c728d2fbb9479e33a1a756dfc31a0403b7cda"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|progress": {
+      "name": "progress",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/progress.go": "0f3c9a5bbd2649c78d04d5dd328b70148209f6b089c2f53894e2c62841eccc08",
+        "ui/progress/progress.html": "743b3f13421f5baf42beb5050efa06e5ab11acd9dbb19a15b9ec679f65d523d7"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|radio": {
+      "name": "radio",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/radio.go": "ebbd425ca7fc47115c7303c647424de3c342f810ab88d8a89752c7e988bb738a",
+        "ui/radio/radio.html": "5906f4b738339889f86138afb5f2d06bead9c802569a5e34c337d1797aacddd0"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|rules": {
+      "name": "rules",
+      "type": "registry:rules",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        ".cursor/rules/ui8kit-primitives.mdc": "12faf3329939e9686bcc8a2e198f0708514eb4715cff86e68af99d86d0be8251"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|select": {
+      "name": "select",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/select.go": "b58c618b1350628b64ccab50600fbcbe14069bd08f68e801686eaca469451e8d",
+        "ui/select/select-opt-group.html": "a73a2aab878193829d76c724ca53114db85b2e9d2f737dd623dadf8dd3c3bb1d",
+        "ui/select/select-option.html": "d8b302d171cf2f5635b869c8e8ef6b1ac5bc327781bf68fc45dbeff9dd58881f",
+        "ui/select/select.html": "ed06fac6721d5f8fecd8d92b2614bb94b8cd685857a712a0bab5d43a358d747a"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|separator": {
+      "name": "separator",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/separator.go": "e1fe0992abf5b383289fe58c9c19d1cfc567d3fb7b6d2495b3f9f30c1417e51c",
+        "ui/separator/separator.html": "b64a1ec64a958d4450e00f0856986f38cf0d3e517aec0bafd010f9b6b6ba49ed"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|switch": {
+      "name": "switch",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/switch.go": "db2c43e9e714437f1bf002cf8c157706d2485c69e6a5287bf994b840cf6ed5fc",
+        "ui/switch/switch.html": "d394605c2e856f89ec840ff9317cfb628d4305456007cb90fe002334a6fbf21e"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|text": {
+      "name": "text",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/text.go": "fb0b28d74f15cfe7c4be1914ef174ccda4475ecadd5c7b74b3748ed10535c5e8",
+        "ui/text/text.html": "1b52cc1be43bb1bdf669ea63eaaf532520da6008d23a3286ec05433229a58898"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|textarea": {
+      "name": "textarea",
+      "type": "registry:ui",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/textarea.go": "783380a17148f212d8a355046c9134b6b6a65787fefa9e1198c2428d45fe1389",
+        "ui/textarea/textarea.html": "62e8931e4f018cc2473f7f8742911ddc3ff70ff3b973a508a13d3f86a0df438b"
+      }
+    },
+    "npm:@ui8kit/registry|htmltemplate|utils": {
+      "name": "utils",
+      "type": "registry:utils",
+      "source": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "files": {
+        "ui/funcs.go": "37c74633f32f470a024d37a21739f483b1f1f0da4e83e5d03359927f26ae32a6",
+        "utils/cn_merge.go": "2761e3565f991314e133f670776bfd342eecf1da2c4b52f72f880e05d3e957b7",
+        "utils/expr.go": "7ba271048a998099aa7be5257b421efc6683e1502e6c08fb20d9914b9dca7fc0",
+        "utils/htmltemplate_attrs.go": "7fbf48b631a59de9f1db80c21bedbc8d9b045504cd5f25e77958083375e3ae99",
+        "utils/render.go": "b9cb1ab209ddfdc33533bb45c13442f2f445ba1bb2873b6abfb25c696ce07779",
+        "utils/tags.go": "6008315e81150bb75b3b907ac412f048b38d2e4e548d240733a06b83369bf66a",
+        "utils/utils.go": "883771cc751e601980375f2a62c3c1bcd0eb52d2c8bd86cfef4652d4b26cdd07",
+        "utils/variants_json.go": "0d0d1343368b25ff1a901b99c81e06908ade9babcf61fe17b6c685abfab251cd"
+      }
+    }
+  }
+}

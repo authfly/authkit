@@ -10,7 +10,7 @@ G="node tools/ui-gates/bin/ui-gates.mjs"
 U=packages/ui; S=$U/react/tests/states.json; out=${GATES_OUT:-$root/.cache/gates}; rm -rf "$out"; mkdir -p "$out"
 src=(); ex=()
 for r in react vue svelte solid webcomponent; do src+=("$U/$r/src"); ex+=(--exclude "$U/$r/src/ui"); done
-for r in templ twig latte jinja2; do for d in authfly blocks; do [ -d "$U/$r/$d" ] && src+=("$U/$r/$d"); done; done
+for r in templ htmltemplate twig latte jinja2; do for d in authfly blocks; do [ -d "$U/$r/$d" ] && src+=("$U/$r/$d"); done; done
 src+=(site); ex+=(--exclude site/dist)
 rc=0
 echo "== source gate"; $G source "${src[@]}" "${ex[@]}" || rc=1
@@ -18,6 +18,7 @@ echo "== render states"
 (cd $U/react && bun tests/render.tsx "$out/react")
 for r in vue svelte solid webcomponent; do (cd $U/$r && bun tests/render.ts "$out/$r" >/dev/null); done
 (cd $U/templ && go run ./tools/render "$root/$S" "$out/templ" >/dev/null)
+(cd $U/htmltemplate && go run ./tools/render "$root/$S" "$out/htmltemplate" >/dev/null)
 for r in twig latte; do (cd $U/$r && php tools/render.php "$root/$S" "$out/$r" >/dev/null); done
 (cd $U/jinja2 && python3 tools/render.py "$root/$S" "$out/jinja2" >/dev/null)
 # react-dom serialises camelCase prop names (autoComplete, inputMode); HTML attribute names are case-insensitive,

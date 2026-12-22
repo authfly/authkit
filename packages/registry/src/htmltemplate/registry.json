@@ -1,0 +1,140 @@
+{
+  "$schema": "https://ui8kit.com/schema/registry.json",
+  "name": "authfly",
+  "homepage": "https://github.com/authfly/authkit",
+  "meta": {
+    "primitives": {
+      "registry": "@ui8kit/registry",
+      "version": "3.7.1",
+      "runtime": "htmltemplate",
+      "url": "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate"
+    },
+    "source": "packages/ui/htmltemplate",
+    "generatedBy": "authfly/codegen (registry)"
+  },
+  "items": [
+    {
+      "name": "authfly-lib",
+      "type": "registry:lib",
+      "runtime": "htmltemplate",
+      "description": "Authfly skin (generated recipe tables + wrappers), Lucide glyph data, widget props and FuncMap runtime.",
+      "registryDependencies": [
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate/utils/utils.json"
+      ],
+      "files": [
+        {
+          "path": "authfly/funcs.go",
+          "target": "authfly/funcs.go"
+        },
+        {
+          "path": "authfly/lucide_icons.go",
+          "target": "authfly/lucide_icons.go"
+        },
+        {
+          "path": "authfly/props.go",
+          "target": "authfly/props.go"
+        },
+        {
+          "path": "authfly/skin.go",
+          "target": "authfly/skin.go"
+        },
+        {
+          "path": "authfly/skin_recipes_gen.go",
+          "target": "authfly/skin_recipes_gen.go"
+        }
+      ]
+    },
+    {
+      "name": "authfly-components",
+      "type": "registry:composite",
+      "runtime": "htmltemplate",
+      "description": "Authfly middle layer (Go html/template {{define}} blocks).",
+      "registryDependencies": [
+        "authfly-lib",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate/components/ui/box.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate/components/ui/button.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate/components/ui/form.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate/components/ui/icon.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate/components/ui/input.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate/components/ui/label.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate/components/ui/link.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate/components/ui/text.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate/utils/utils.json"
+      ],
+      "files": [
+        {
+          "path": "authfly/alert.html",
+          "target": "authfly/alert.html"
+        },
+        {
+          "path": "authfly/badge.html",
+          "target": "authfly/badge.html"
+        },
+        {
+          "path": "authfly/card.html",
+          "target": "authfly/card.html"
+        },
+        {
+          "path": "authfly/field.html",
+          "target": "authfly/field.html"
+        },
+        {
+          "path": "authfly/layout.html",
+          "target": "authfly/layout.html"
+        },
+        {
+          "path": "authfly/lucide_icon.html",
+          "target": "authfly/lucide_icon.html"
+        },
+        {
+          "path": "authfly/parts.html",
+          "target": "authfly/parts.html"
+        },
+        {
+          "path": "authfly/title.html",
+          "target": "authfly/title.html"
+        }
+      ]
+    },
+    {
+      "name": "authfly-widgets",
+      "type": "registry:block",
+      "runtime": "htmltemplate",
+      "description": "The 6 Authfly widgets (one source file in this runtime) + their types.",
+      "registryDependencies": [
+        "authfly-lib",
+        "authfly-components",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate/components/ui/checkbox.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate/components/ui/label.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate/components/ui/separator.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/htmltemplate/utils/utils.json"
+      ],
+      "files": [
+        {
+          "path": "authfly/authfly_account.html",
+          "target": "authfly/authfly_account.html"
+        },
+        {
+          "path": "authfly/authfly_consent.html",
+          "target": "authfly/authfly_consent.html"
+        },
+        {
+          "path": "authfly/authfly_notice.html",
+          "target": "authfly/authfly_notice.html"
+        },
+        {
+          "path": "authfly/authfly_request.html",
+          "target": "authfly/authfly_request.html"
+        },
+        {
+          "path": "authfly/authfly_sign_in.html",
+          "target": "authfly/authfly_sign_in.html"
+        },
+        {
+          "path": "authfly/authfly_sign_up.html",
+          "target": "authfly/authfly_sign_up.html"
+        }
+      ]
+    }
+  ]
+}

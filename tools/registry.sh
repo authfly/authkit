@@ -7,8 +7,8 @@
 #                                  render the 20 states from the installed copy; parity with react (tools/parity.py).
 set -euo pipefail
 root=$(cd "$(dirname "$0")/.." && pwd); cd "$root"
-RT=(react vue svelte solid webcomponent templ twig latte jinja2)
-CLI=(npx --yes ui8kit@3.4.0)
+RT=(react vue svelte solid webcomponent templ htmltemplate twig latte jinja2)
+CLI=(npx --yes ui8kit@3.7.3)
 export UI8KIT_EXPERIMENTAL=webcomponent
 P=3.3.0; R=packages/registry; U=packages/ui
 build() {
@@ -25,10 +25,11 @@ for r in "${RT[@]}"; do
   echo "== $r"; d=$T/ui/$r; mkdir -p "$d"; dir=$(jq -r '.dir' "$U/$r/ui8kit.config.json")
   # a consumer brings its own module manifest first: the CLI rewrites Go import paths to the go.mod module
   for m in go.mod go.sum package.json composer.json pyproject.toml; do [ -f "$U/$r/$m" ] && cp "$U/$r/$m" "$d/"; done
-  (cd "$d" && "${CLI[@]}" init --yes --framework "$r" --dir "$dir" --registry-url "https://unpkg.com/@ui8kit/registry@$P/r/$r" >/dev/null)
+  rp=$(jq -r '.meta.primitives.version' "$R/src/$r/registry.json")
+  (cd "$d" && "${CLI[@]}" init --yes --framework "$r" --dir "$dir" --registry-url "https://unpkg.com/@ui8kit/registry@$rp/r/$r" >/dev/null)
   items=$(jq -r '.items[].name' "$R/src/$r/registry.json" | tr '\n' ' ')
   # bricks the package has installed but no Authfly item uses (dialog, meter, ...) come from the primitives registry directly
-  extra=$(jq -r --arg u "https://unpkg.com/@ui8kit/registry@$P/r/$r" '.items[]|select(.name!="utils" and .name!="rules")|"\($u)/components/ui/\(.name).json"' "$U/$r/ui8kit.lock.json" | tr '\n' ' ')
+  extra=$(jq -r --arg u "https://unpkg.com/@ui8kit/registry@$rp/r/$r" '.items[]|select(.name!="utils" and .name!="rules")|"\($u)/components/ui/\(.name).json"' "$U/$r/ui8kit.lock.json" | tr '\n' ' ')
   (cd "$d" && "${CLI[@]}" add $items --registry-url "http://127.0.0.1:$port/$r" --strict-cdn >/dev/null && "${CLI[@]}" add $extra >/dev/null)
   (cd "$d" && "${CLI[@]}" check)
   if [ $r = twig ] || [ $r = latte ]; then
@@ -49,6 +50,7 @@ S=$T/ui/react/tests/states.json
 (cd $T/ui/react && bun tests/render.tsx "$out/react" >/dev/null)
 for r in vue svelte solid webcomponent; do (cd $T/ui/$r && bun tests/render.ts "$out/$r" >/dev/null); done
 (cd $T/ui/templ && go run ./tools/render "$S" "$out/templ" >/dev/null)
+(cd $T/ui/htmltemplate && go run ./tools/render "$S" "$out/htmltemplate" >/dev/null)
 for r in twig latte; do (cd $T/ui/$r && php tools/render.php "$S" "$out/$r" >/dev/null); done
 (cd $T/ui/jinja2 && python3 tools/render.py "$S" "$out/jinja2" >/dev/null)
 python3 tools/parity.py "$out"
