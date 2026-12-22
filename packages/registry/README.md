@@ -22,17 +22,17 @@ manifests only point at them.
 | `authfly` | `registry:block` | JS entry `authfly.ts` (webcomponent + `define.ts`), depends on every widget |
 
 Primitives are never copied: each item lists the bricks its files import as **pinned URLs** of
-`https://unpkg.com/@ui8kit/registry@3.3.0/r/<rt>/…` (the version in every `ui8kit.lock.json`); the manifest carries
+`https://unpkg.com/@ui8kit/registry@3.7.1/r/<rt>/…` (the version in every `ui8kit.lock.json`); the manifest carries
 `meta.primitives` (copied to `index.json` by `ui8kit build`).
 
 ## Smoke (CI)
 
 `bash tools/registry.sh smoke`: builds `r/`, serves it on `127.0.0.1`, and per runtime in an empty dir runs
-`ui8kit init` (primitives from unpkg 3.3.0) → `ui8kit add <every Authfly item>` from the local server → `ui8kit check`
+`ui8kit init` (primitives from unpkg 3.7.1) → `ui8kit add <every Authfly item>` from the local server → `ui8kit check`
 (mixed-source lock) → every Authfly and primitive file byte-identical to `packages/ui/<rt>` → renders the 20 states from
 the installed copy → `tools/parity.py`: 8 × 20/20 with react.
 
-## Known limits (ui8kit 3.4.0 / registry 3.3.0)
+## Known limits (ui8kit 3.7.3 / registry 3.7.1)
 
 - **Twig, Latte**: with `"dir": "."` the CLI reads a target `src/X` as a legacy src-root path and installs it as `X`
   (`resolveFileInstallPath`), so `authfly-lib` (`src/*.php`, PSR-4 `Authfly\Twig\` / `Authfly\Latte\`) lands in the
@@ -43,7 +43,7 @@ the installed copy → `tools/parity.py`: 8 × 20/20 with react.
   path to the consumer's `go.mod` on install. Zero external Go dependencies (stdlib `html/template` only).
 - **Jinja2**: `authfly_jinja` is installed as files; `pip install` / `requirements.txt` are the app's job.
 - **webcomponent**: `ui8kit init --framework webcomponent` needs `UI8KIT_EXPERIMENTAL=webcomponent` and primitives come
-  from `@ui8kit/registry@3.3.0` on unpkg; `registry.buildy.tw` has no webcomponent registry.
+  from `@ui8kit/registry@3.7.1` on unpkg; `registry.buildy.tw` has no webcomponent registry.
 - **npm/composer deps** (`react`, `vue`, `twig/twig`, …) are not declared on the items; the app already has its framework.
 - `ui8kit scan` is not used: it does not see server targets and writes bare-name dependencies.
 

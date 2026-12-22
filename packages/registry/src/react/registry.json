@@ -5,9 +5,9 @@
   "meta": {
     "primitives": {
       "registry": "@ui8kit/registry",
-      "version": "3.3.0",
+      "version": "3.7.1",
       "runtime": "react",
-      "url": "https://unpkg.com/@ui8kit/registry@3.3.0/r/react"
+      "url": "https://unpkg.com/@ui8kit/registry@3.7.1/r/react"
     },
     "source": "packages/ui/react",
     "generatedBy": "authfly/codegen (registry)"
@@ -19,7 +19,7 @@
       "runtime": "react",
       "description": "Authfly skin (class recipes + wrappers), Lucide glyph data, widget props and theme tokens.",
       "registryDependencies": [
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/utils/utils.json"
       ],
       "files": [
         {
@@ -55,13 +55,13 @@
       "description": "Authfly middle layer: Card, Field, Alert, Badge, LucideIcon, layout and shared widget parts.",
       "registryDependencies": [
         "authfly-lib",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/box.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/form.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/icon.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/input.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/label.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/text.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/box.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/form.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/icon.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/input.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/label.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/text.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/utils/utils.json"
       ],
       "files": [
         {
@@ -110,11 +110,11 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/button.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/input.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/link.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/text.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/button.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/input.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/link.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/text.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/utils/utils.json"
       ],
       "files": [
         {
@@ -135,13 +135,13 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/button.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/checkbox.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/input.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/label.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/link.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/text.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/button.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/checkbox.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/input.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/label.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/link.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/text.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/utils/utils.json"
       ],
       "files": [
         {
@@ -162,10 +162,10 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/button.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/input.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/link.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/button.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/input.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/link.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/utils/utils.json"
       ],
       "files": [
         {
@@ -186,10 +186,10 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/button.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/link.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/text.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/button.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/link.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/text.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/utils/utils.json"
       ],
       "files": [
         {
@@ -210,10 +210,10 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/box.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/button.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/text.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/box.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/button.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/text.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/utils/utils.json"
       ],
       "files": [
         {
@@ -234,11 +234,11 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/box.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/button.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/separator.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/components/ui/text.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/box.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/button.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/separator.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/components/ui/text.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/utils/utils.json"
       ],
       "files": [
         {
@@ -265,7 +265,7 @@
         "authfly-notice",
         "authfly-consent",
         "authfly-account",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/react/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/react/utils/utils.json"
       ],
       "files": [
         {

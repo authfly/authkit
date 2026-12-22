@@ -5,9 +5,9 @@
   "meta": {
     "primitives": {
       "registry": "@ui8kit/registry",
-      "version": "3.3.0",
+      "version": "3.7.1",
       "runtime": "svelte",
-      "url": "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte"
+      "url": "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte"
     },
     "source": "packages/ui/svelte",
     "generatedBy": "authfly/codegen (registry)"
@@ -19,7 +19,7 @@
       "runtime": "svelte",
       "description": "Authfly skin (class recipes + wrappers), Lucide glyph data, widget props and theme tokens.",
       "registryDependencies": [
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/utils/utils.json"
       ],
       "files": [
         {
@@ -59,12 +59,12 @@
       "description": "Authfly middle layer: Card, Field, Alert, Badge, LucideIcon, layout and shared widget parts.",
       "registryDependencies": [
         "authfly-lib",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/box.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/form.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/icon.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/label.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/text.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/box.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/form.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/icon.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/label.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/text.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/utils/utils.json"
       ],
       "files": [
         {
@@ -137,11 +137,11 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/button.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/input.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/link.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/text.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/button.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/input.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/link.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/text.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/utils/utils.json"
       ],
       "files": [
         {
@@ -162,13 +162,13 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/button.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/checkbox.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/input.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/label.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/link.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/text.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/button.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/checkbox.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/input.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/label.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/link.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/text.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/utils/utils.json"
       ],
       "files": [
         {
@@ -189,10 +189,10 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/button.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/input.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/link.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/button.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/input.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/link.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/utils/utils.json"
       ],
       "files": [
         {
@@ -213,11 +213,11 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/button.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/input.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/link.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/text.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/button.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/input.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/link.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/text.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/utils/utils.json"
       ],
       "files": [
         {
@@ -238,11 +238,11 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/box.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/button.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/input.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/text.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/box.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/button.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/input.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/text.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/utils/utils.json"
       ],
       "files": [
         {
@@ -263,12 +263,12 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/box.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/button.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/input.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/separator.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/components/ui/text.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/box.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/button.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/input.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/separator.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/components/ui/text.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/utils/utils.json"
       ],
       "files": [
         {
@@ -295,7 +295,7 @@
         "authfly-notice",
         "authfly-consent",
         "authfly-account",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/svelte/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/svelte/utils/utils.json"
       ],
       "files": [
         {

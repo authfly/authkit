@@ -3,13 +3,15 @@
 
 import { append, applyRest, defineLight, setAttr, str, type Children, type PropMeta } from "../../utils/wc";
 import { buttonClasses, type ButtonBaseProps } from "./button.shared";
-import { isSetStr, oneOfOr, safeUrl } from "../../utils/expr";
+import { isSetStr, oneOfOr, optBoolStr, safeUrl } from "../../utils/expr";
 
 /** Button renders a button element, or an anchor when Href is set. */
 export type ButtonElementProps = {
   type?: "button" | "submit" | "reset";
   href?: string;
   disabled?: boolean;
+  pressed?: boolean;
+  expanded?: boolean;
   form?: string | number;
   "aria-label"?: string | number;
   "aria-pressed"?: string | number;
@@ -21,13 +23,14 @@ export type ButtonElementProps = {
 export type { ButtonBaseProps as ButtonContractProps };
 
 export function renderButton(props: ButtonElementProps = {}, children: Children = []): Element {
-  const { type, href, disabled, class: className, ...rest } = props;
+  const { type, href, disabled, pressed, expanded, class: className, ...rest } = props;
   const cls = buttonClasses({ className });
   const out: Element[] = [];
   if (isSetStr(href)) {
     const el0 = document.createElement("a");
     { const s = str(safeUrl(href)); if (s.trim() !== "") setAttr(el0, "href", s); }
     if (cls !== "") setAttr(el0, "class", cls);
+    { const s = str(optBoolStr(expanded)); if (s.trim() !== "") setAttr(el0, "aria-expanded", s); }
     if (disabled) setAttr(el0, "aria-disabled", str("true"));
     if (disabled) setAttr(el0, "tabindex", str(-1));
     applyRest(el0, rest, { blank: ["aria-label", "aria-pressed", "aria-expanded", "aria-controls"] });
@@ -38,6 +41,8 @@ export function renderButton(props: ButtonElementProps = {}, children: Children 
     { const s = str(oneOfOr(type, "button", "submit", "reset")); if (s.trim() !== "") setAttr(el1, "type", s); }
     if (cls !== "") setAttr(el1, "class", cls);
     if (disabled) setAttr(el1, "disabled", "");
+    { const s = str(optBoolStr(pressed)); if (s.trim() !== "") setAttr(el1, "aria-pressed", s); }
+    { const s = str(optBoolStr(expanded)); if (s.trim() !== "") setAttr(el1, "aria-expanded", s); }
     applyRest(el1, rest, { blank: ["aria-label", "aria-pressed", "aria-expanded", "aria-controls"] });
     append(el1, children);
     out.push(el1);
@@ -45,7 +50,7 @@ export function renderButton(props: ButtonElementProps = {}, children: Children 
   return out[0]!;
 }
 
-export const buttonMeta: PropMeta = { "type": "string", "href": "string", "disabled": "bool" };
+export const buttonMeta: PropMeta = { "type": "string", "href": "string", "disabled": "bool", "pressed": "bool", "expanded": "bool" };
 
 /** Register `<ui8-button>` (light DOM; replaces itself with the primitive). */
 export function defineButton(tagName = "ui8-button"): void {

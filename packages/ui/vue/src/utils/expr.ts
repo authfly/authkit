@@ -67,6 +67,10 @@ export const eqStr = (a: string | null | undefined, b: string | null | undefined
 export const boolStr = (v: boolean | null | undefined): "true" | "false" =>
   v ? "true" : "false";
 
+/** Tri-state ARIA state: "true"/"false" when set, "" when unset (attribute omitted). */
+export const optBoolStr = (v: boolean | null | undefined): "true" | "false" | "" =>
+  v === true ? "true" : v === false ? "false" : "";
+
 /** Concatenation of trimmed parts (icon `Prefix + Name`). */
 export const concatTrim = (...parts: (string | null | undefined)[]): string =>
   parts.map(trimStr).join("");
@@ -105,8 +109,14 @@ export const safeUrl = (v: string | null | undefined, dataImage = false): string
 export type RestRule = { readonly img?: boolean; readonly blank?: readonly string[] };
 
 const URL_KEYS = new Set(["href", "src", "action", "formaction", "poster", "cite", "background", "xlink:href", "xlinkhref"]);
-/** True when a rest entry must be omitted: an unsafe URL or a blank optional attribute (`value` is never in `blank`). */
+/** An invalid attribute name (empty, ASCII whitespace/control, quotes, <, >, /, =): dropped in every target. */
+const INVALID_ATTR_NAME = /[\u0000-\u0020\u007f"'<>/=]/;
+/**
+ * True when a rest entry must be omitted: an invalid attribute name, an unsafe URL or a blank optional attribute
+ * (`value` is never in `blank`).
+ */
 export function dropRestKey(k: string, v: unknown, rule?: RestRule): boolean {
+  if (k === "" || INVALID_ATTR_NAME.test(k)) return true;
   if (typeof v !== "string") return false;
   const key = k.toLowerCase();
   if (rule?.blank?.includes(key) && v.trim() === "") return true;

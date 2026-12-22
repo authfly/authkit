@@ -5,9 +5,9 @@
   "meta": {
     "primitives": {
       "registry": "@ui8kit/registry",
-      "version": "3.3.0",
+      "version": "3.7.1",
       "runtime": "webcomponent",
-      "url": "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent"
+      "url": "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent"
     },
     "source": "packages/ui/webcomponent",
     "generatedBy": "authfly/codegen (registry)"
@@ -19,7 +19,7 @@
       "runtime": "webcomponent",
       "description": "Authfly skin (class recipes + wrappers), Lucide glyph data, widget props and theme tokens.",
       "registryDependencies": [
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/utils/utils.json"
       ],
       "files": [
         {
@@ -59,14 +59,14 @@
       "description": "Authfly middle layer: Card, Field, Alert, Badge, LucideIcon, layout and shared widget parts.",
       "registryDependencies": [
         "authfly-lib",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/components/ui/box.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/components/ui/button.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/components/ui/form.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/components/ui/icon.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/components/ui/input.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/components/ui/label.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/components/ui/text.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/components/ui/box.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/components/ui/button.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/components/ui/form.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/components/ui/icon.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/components/ui/input.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/components/ui/label.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/components/ui/text.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/utils/utils.json"
       ],
       "files": [
         {
@@ -115,15 +115,15 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/components/ui/box.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/components/ui/button.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/components/ui/checkbox.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/components/ui/input.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/components/ui/label.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/components/ui/link.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/components/ui/separator.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/components/ui/text.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/components/ui/box.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/components/ui/button.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/components/ui/checkbox.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/components/ui/input.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/components/ui/label.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/components/ui/link.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/components/ui/separator.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/components/ui/text.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/utils/utils.json"
       ],
       "files": [
         {
@@ -189,7 +189,7 @@
         "authfly-lib",
         "authfly-components",
         "authfly-widgets",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/webcomponent/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent/utils/utils.json"
       ],
       "files": [
         {

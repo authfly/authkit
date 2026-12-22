@@ -80,6 +80,12 @@ final class Rt
         return $v ? 'true' : 'false';
     }
 
+    /** Tri-state ARIA state: 'true'/'false' when set, '' when null (attribute omitted). */
+    public static function optBoolStr(mixed $v): string
+    {
+        return $v === null ? '' : ($v ? 'true' : 'false');
+    }
+
     /** Concatenation of trimmed parts (icon Prefix + Name). */
     public static function concatTrim(array $parts): string
     {
@@ -201,9 +207,25 @@ final class Rt
      * attribute ($blank, lowercase names; never value) becomes null. The key stays, so the caller still wins over
      * the named attribute of the same name and the attribute is omitted.
      */
+    /**
+     * An Attrs key that may be printed as an attribute name: not empty, no ASCII whitespace/control characters, quotes,
+     * <, >, / or = (an invalid key is dropped in every server target, never escaped into markup).
+     */
+    public static function validAttrName(mixed $name): bool
+    {
+        if (is_int($name)) {
+            return true; // a numeric key ("1") becomes an int array key in PHP
+        }
+        return is_string($name) && $name !== '' && preg_match('/[\x00-\x20\x7f"\'<>\/=]/', $name) !== 1;
+    }
+
     public static function restAttrs(array $attrs, bool $img = false, array $blank = []): array
     {
         foreach ($attrs as $name => $value) {
+            if (!self::validAttrName($name)) {
+                unset($attrs[$name]);
+                continue;
+            }
             if (!is_string($value)) {
                 continue;
             }

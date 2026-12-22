@@ -1,3 +1,3 @@
 # Pinned sibling repos (tools/deps.sh checks them out into .deps/<name>). Update a pin: tools/deps.sh --bump <name>.
 # name     url                                         commit
-codegen    https://github.com/authfly/codegen.git      94b6ad626a9d2e2b26c2d569195876102a324da4
+codegen    https://github.com/authfly/codegen.git      7939185c9387d063e1add87fcfbd7664334fc793

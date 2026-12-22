@@ -1,6 +1,6 @@
 {
   "name": "authfly/twig",
-  "description": "Authfly widgets for Twig on UI8Kit 3 primitives (CLI 3.2.1, registry 3.3.0).",
+  "description": "Authfly widgets for Twig on UI8Kit 3 primitives (CLI 3.7.3, registry 3.7.1).",
   "type": "library",
   "homepage": "https://github.com/authfly/authkit",
   "license": "Apache-2.0",

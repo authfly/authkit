@@ -4,10 +4,10 @@
 
 > **Do not edit in the mirror.** Source: https://github.com/authfly/authkit/tree/main/packages/ui/twig — changes are synced to the mirror automatically.
 
-Composer package `authfly/twig`. Primitives from `npx ui8kit@3` (CLI 3.2.1, registry 3.3.0):
+Composer package `authfly/twig`. Primitives from `npx ui8kit@3` (CLI 3.7.3, registry 3.7.1):
 
-    npx ui8kit@3 init --yes --framework twig --runtime twig --dir . --registry-version 3.3.0
-    npx ui8kit@3 add --all --runtime twig --registry-version 3.3.0
+    npx ui8kit@3 init --yes --framework twig --runtime twig --dir . --registry-version 3.7.1
+    npx ui8kit@3 add --all --runtime twig --registry-version 3.7.1
     composer require "twig/twig:^3.0" && composer dump-autoload
 
 `ui/` (templates) and `runtime/` (`UI8Kit\Twig\*`) are CLI-owned — never edit; `npx ui8kit@3 check`.

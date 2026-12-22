@@ -1,5 +1,5 @@
 {
-  "$schema": "https://cdn.jsdelivr.net/npm/@ui8kit/registry@3/schema/schema.json",
+  "$schema": "https://registry.buildy.tw/schema/config.json",
   "contractVersion": "2.0.0",
   "framework": "twig",
   "runtime": "twig",
@@ -8,7 +8,7 @@
   "dir": ".",
   "aliases": {
     "@": "./.",
-    "@/lib": "././lib",
+    "@/lib": "././blocks/presets",
     "@/utils": "././utils",
     "@/components": "././components",
     "@/ui": "././ui",
@@ -18,6 +18,6 @@
     "@/widgets": "././widgets"
   },
   "registry": "@ui8kit",
-  "registryVersion": "3.3.0",
+  "registryUrl": "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig",
   "importStyle": "alias"
 }

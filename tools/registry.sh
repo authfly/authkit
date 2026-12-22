@@ -2,7 +2,7 @@
 # Authfly brand registry (packages/registry): build + install smoke. Nothing is published anywhere.
 #   bash tools/registry.sh build   manifests (tools/codegen.sh registry) -> `ui8kit build` -> packages/registry/r/<rt>/ (gitignored)
 #   bash tools/registry.sh smoke   build, serve r/ on 127.0.0.1, then per runtime in a clean dir:
-#                                  ui8kit init (primitives @ui8kit/registry@3.3.0 from unpkg) + ui8kit add <every Authfly item>
+#                                  ui8kit init (primitives @ui8kit/registry@3.7.1 from unpkg) + ui8kit add <every Authfly item>
 #                                  from the local server; ui8kit check; installed tree == packages/ui/<rt> (byte-identical);
 #                                  render the 20 states from the installed copy; parity with react (tools/parity.py).
 set -euo pipefail
@@ -10,7 +10,7 @@ root=$(cd "$(dirname "$0")/.." && pwd); cd "$root"
 RT=(react vue svelte solid webcomponent htmltemplate twig latte jinja2)
 CLI=(npx --yes ui8kit@3.7.3)
 export UI8KIT_EXPERIMENTAL=webcomponent
-P=3.3.0; R=packages/registry; U=packages/ui
+P=3.7.1; R=packages/registry; U=packages/ui
 build() {
   bash tools/codegen.sh registry
   for r in "${RT[@]}"; do rm -rf "$R/r/$r"; (cd "$U/$r" && "${CLI[@]}" build "../../registry/src/$r/registry.json" -o "../../registry/r/$r" >/dev/null); done

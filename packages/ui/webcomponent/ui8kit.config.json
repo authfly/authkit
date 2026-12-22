@@ -1,5 +1,5 @@
 {
-  "$schema": "https://cdn.jsdelivr.net/npm/@ui8kit/registry@3/schema/schema.json",
+  "$schema": "https://registry.buildy.tw/schema/config.json",
   "contractVersion": "2.0.0",
   "framework": "webcomponent",
   "runtime": "webcomponent",
@@ -8,16 +8,16 @@
   "dir": "src",
   "aliases": {
     "@": "./src",
-    "@/lib": "./src/lib",
+    "@/lib": "./src/presets",
     "@/utils": "./src/utils",
     "@/components": "./src/components",
-    "@/ui": "./src/ui",
+    "@/ui": "./src/primitives",
     "@/blocks": "./src/blocks",
     "@/layouts": "./src/layouts",
     "@/variants": "./src/variants",
     "@/widgets": "./src/widgets"
   },
   "registry": "@ui8kit",
-  "registryVersion": "3.3.0",
+  "registryUrl": "https://unpkg.com/@ui8kit/registry@3.7.1/r/webcomponent",
   "importStyle": "alias"
 }

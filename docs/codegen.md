@@ -1,13 +1,13 @@
 # Primitives and parity
 
 The widgets are written once per runtime on top of the **UI8Kit 3** primitives (Box, Text, Button, Link, Input,
-Label, Checkbox, Form, Separator, Icon and the rest of the 19), installed by the CLI from `@ui8kit/registry` 3.3.0.
+Label, Checkbox, Form, Separator, Icon and the rest of the 19), installed by the CLI from `@ui8kit/registry` 3.7.1.
 
 ## Install (per runtime folder)
 
 ```sh
-npx ui8kit@3 init --yes --framework <rt> --runtime <rt> --dir <dir> --registry-version 3.3.0
-npx ui8kit@3 add --all --runtime <rt> --registry-version 3.3.0
+npx ui8kit@3 init --yes --framework <rt> --runtime <rt> --dir <dir> --registry-version 3.7.1
+npx ui8kit@3 add --all --runtime <rt> --registry-version 3.7.1
 npx ui8kit@3 check        # before every commit: CLI-owned files are unchanged
 ```
 
@@ -24,7 +24,7 @@ The generators live in [authfly/codegen](https://github.com/authfly/codegen) (pi
 **Widgets from one spec**: `tools/codegen.sh widgets` prints `specs/widgets/*.def.ts` of authfly/codegen into the 9
 targets; sign-in is generated (`authfly-sign-in.*`, htmltemplate `authfly_sign_in.html`, Web Components
 `blocks/authfly-sign-in.ts`), the other five widgets and the middle layer are still written per runtime.
-All of it they are packaged as a brand registry (`authfly-lib`, `authfly-components`, widget blocks) with primitives as pinned `@ui8kit/registry@3.3.0` URLs: see [packages/registry](../packages/registry/README.md) (`tools/codegen.sh registry`, `bash tools/registry.sh smoke`, `tools/codegen.sh publish <site>`).
+All of it they are packaged as a brand registry (`authfly-lib`, `authfly-components`, widget blocks) with primitives as pinned `@ui8kit/registry@3.7.1` URLs: see [packages/registry](../packages/registry/README.md) (`tools/codegen.sh registry`, `bash tools/registry.sh smoke`, `tools/codegen.sh publish <site>`).
 
 ## Layers
 

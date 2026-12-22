@@ -5,9 +5,9 @@
   "meta": {
     "primitives": {
       "registry": "@ui8kit/registry",
-      "version": "3.3.0",
+      "version": "3.7.1",
       "runtime": "twig",
-      "url": "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig"
+      "url": "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig"
     },
     "source": "packages/ui/twig",
     "generatedBy": "authfly/codegen (registry)"
@@ -19,7 +19,7 @@
       "runtime": "twig",
       "description": "Authfly skin (generated recipe tables + wrappers), Lucide glyph data and the template extension.",
       "registryDependencies": [
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/utils/utils.json"
       ],
       "files": [
         {
@@ -47,15 +47,15 @@
       "description": "Authfly middle layer macros: Card, Field, Alert, Badge, LucideIcon, layout.",
       "registryDependencies": [
         "authfly-lib",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/components/ui/box.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/components/ui/button.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/components/ui/form.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/components/ui/icon.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/components/ui/input.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/components/ui/label.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/components/ui/link.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/components/ui/text.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/components/ui/box.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/components/ui/button.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/components/ui/form.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/components/ui/icon.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/components/ui/input.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/components/ui/label.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/components/ui/link.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/components/ui/text.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/utils/utils.json"
       ],
       "files": [
         {
@@ -72,7 +72,7 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/utils/utils.json"
       ],
       "files": [
         {
@@ -89,9 +89,9 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/components/ui/checkbox.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/components/ui/label.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/components/ui/checkbox.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/components/ui/label.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/utils/utils.json"
       ],
       "files": [
         {
@@ -108,7 +108,7 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/utils/utils.json"
       ],
       "files": [
         {
@@ -125,7 +125,7 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/utils/utils.json"
       ],
       "files": [
         {
@@ -142,7 +142,7 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/utils/utils.json"
       ],
       "files": [
         {
@@ -159,8 +159,8 @@
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/components/ui/separator.json",
-        "https://unpkg.com/@ui8kit/registry@3.3.0/r/twig/utils/utils.json"
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/components/ui/separator.json",
+        "https://unpkg.com/@ui8kit/registry@3.7.1/r/twig/utils/utils.json"
       ],
       "files": [
         {
