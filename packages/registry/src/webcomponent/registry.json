@@ -111,7 +111,7 @@
       "name": "authfly-widgets",
       "type": "registry:block",
       "runtime": "webcomponent",
-      "description": "The 6 Authfly widgets (one source file in this runtime) + their types.",
+      "description": "The 6 Authfly widgets (grouped in this runtime) + their types.",
       "registryDependencies": [
         "authfly-lib",
         "authfly-components",

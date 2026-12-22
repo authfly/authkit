@@ -1,0 +1,219 @@
+{{- /* Docs site views on the UI8Kit 3 html/template primitives (ui/*) and the Authfly middle layer (authfly/*). */ -}}
+
+{{- define "site_document" -}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>{{.Title}}</title>
+<link rel="stylesheet" href="assets/app.css"/>
+<script src="assets/theme.js"></script>
+</head>
+<body class="bg-background text-foreground">{{.Children}}</body>
+</html>
+{{- end -}}
+
+{{- define "site_header" -}}
+{{- $brand := site_exec "site_brand_inner" nil -}}
+{{- $links := site_exec "site_header_links" nil -}}
+{{- $inner := site_exec "site_header_inner" (ui8kit_dict "Brand" $brand "Links" $links) -}}
+{{- ui8kit_render "box" (ui8kit_dict "Tag" "header" "Class" "sticky top-0 z-10 w-full border-b border-border bg-background" "Children" $inner) -}}
+{{- end -}}
+
+{{- define "site_brand_inner" -}}
+{{- af_render "authfly_icon" (ui8kit_dict "name" "shield-check" "size" "md") -}}
+{{- ui8kit_render "text" (ui8kit_dict "Tag" "span" "Children" "Authfly") -}}
+{{- end -}}
+
+{{- define "site_header_links" -}}
+{{- ui8kit_render "link" (ui8kit_dict "Href" "architecture.html" "Class" "text-sm text-muted-foreground hover:text-foreground" "Children" "Docs") -}}
+{{- ui8kit_render "link" (ui8kit_dict "Href" "widgets.html" "Class" "text-sm text-muted-foreground hover:text-foreground" "Children" "Widgets") -}}
+{{- site_exec "site_theme_toggle" nil -}}
+{{- end -}}
+
+{{- define "site_header_inner" -}}
+{{- $bar := site_exec "site_header_bar" . -}}
+{{- ui8kit_render "box" (ui8kit_dict "Class" "mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-4" "Children" $bar) -}}
+{{- end -}}
+
+{{- define "site_header_bar" -}}
+{{- ui8kit_render "link" (ui8kit_dict "Href" "index.html" "Class" "flex items-center gap-2 font-semibold" "Children" .Brand) -}}
+{{- af_render "authfly_group" (ui8kit_dict "gap" "4" "align" "center" "children" .Links) -}}
+{{- end -}}
+
+{{- define "site_theme_toggle" -}}
+{{- $icons := site_exec "site_theme_toggle_icons" nil -}}
+{{- ui8kit_render "button" (ui8kit_dict "Type" "button" "Class" (site_button_skin "ghost" "w-10 px-0") "AriaLabel" "Dark mode" "AriaPressed" "false" "Attrs" (ui8kit_dict "data-ui8kit" "theme-toggle" "data-testid" "theme-toggle") "Children" $icons) -}}
+{{- end -}}
+
+{{- define "site_theme_toggle_icons" -}}
+{{- ui8kit_render "text" (ui8kit_dict "Tag" "span" "Class" "dark:hidden" "Children" (af_render "authfly_icon" (ui8kit_dict "name" "moon" "size" "md"))) -}}
+{{- ui8kit_render "text" (ui8kit_dict "Tag" "span" "Class" "hidden dark:inline" "Children" (af_render "authfly_icon" (ui8kit_dict "name" "sun" "size" "md"))) -}}
+{{- end -}}
+
+{{- define "site_sidebar" -}}
+{{- $secs := site_exec "site_sidebar_sections" . -}}
+{{- ui8kit_render "box" (ui8kit_dict "Tag" "nav" "Class" "flex flex-col gap-6" "Attrs" (ui8kit_dict "aria-label" "Documentation") "Children" $secs) -}}
+{{- end -}}
+
+{{- define "site_sidebar_sections" -}}
+{{- $cur := .Current -}}
+{{- range .Nav -}}
+{{- $secBody := site_exec "site_sidebar_section" (ui8kit_dict "Sec" . "Current" $cur) -}}
+{{- af_render "authfly_stack" (ui8kit_dict "gap" "2" "children" $secBody) -}}
+{{- end -}}
+{{- end -}}
+
+{{- define "site_sidebar_section" -}}
+{{- ui8kit_render "text" (ui8kit_dict "Class" "text-xs font-semibold uppercase text-muted-foreground" "Children" .Sec.Title) -}}
+{{- $items := site_exec "site_sidebar_items" . -}}
+{{- ui8kit_render "box" (ui8kit_dict "Tag" "ul" "Class" "flex flex-col gap-2" "Children" $items) -}}
+{{- end -}}
+
+{{- define "site_sidebar_items" -}}
+{{- $cur := .Current -}}
+{{- range .Sec.Pages -}}
+{{- $on := eq .Slug $cur -}}
+{{- $lnk := ui8kit_render "link" (ui8kit_dict "Href" (af_cat .Slug ".html") "Class" (site_nav_class $on) "Attrs" (site_current_attr $on) "Children" .Title) -}}
+{{- ui8kit_render "box" (ui8kit_dict "Tag" "li" "Children" $lnk) -}}
+{{- end -}}
+{{- end -}}
+
+{{- define "site_spans" -}}
+{{- range . -}}
+{{- if eq .Kind "code" -}}
+{{- ui8kit_render "text" (ui8kit_dict "Tag" "code" "Class" "rounded bg-muted px-2 text-sm text-foreground" "Children" .Text) -}}
+{{- else if eq .Kind "strong" -}}
+{{- ui8kit_render "text" (ui8kit_dict "Tag" "strong" "Class" "font-semibold text-foreground" "Children" .Text) -}}
+{{- else if eq .Kind "link" -}}
+{{- ui8kit_render "link" (ui8kit_dict "Href" .Href "External" (site_is_external .Href) "Class" "font-medium text-primary underline underline-offset-4" "Children" .Text) -}}
+{{- else -}}
+{{.Text}}
+{{- end -}}
+{{- end -}}
+{{- end -}}
+
+{{- define "site_preview_frame" -}}
+{{- $head := site_exec "site_preview_head" . -}}
+{{- $body := ui8kit_render "box" (ui8kit_dict "Class" "bg-background px-4 py-8" "Children" .Widget) -}}
+{{- $cap := ui8kit_render "text" (ui8kit_dict "Tag" "figcaption" "Class" "border-t border-border px-4 py-2 text-sm text-muted-foreground" "Children" .Note) -}}
+{{- $inner := site_exec "site_concat3" (ui8kit_dict "A" $head "B" $body "C" $cap) -}}
+{{- ui8kit_render "box" (ui8kit_dict "Tag" "figure" "Class" "flex flex-col overflow-hidden rounded inset-ring inset-ring-border" "Attrs" (ui8kit_dict "data-preview" .Slug "id" (af_cat "preview-" .Slug)) "Children" $inner) -}}
+{{- end -}}
+
+{{- define "site_preview_head" -}}
+{{- $title := ui8kit_render "text" (ui8kit_dict "Class" "text-sm font-semibold" "Children" .Name) -}}
+{{- $badge := af_render "authfly_badge" (ui8kit_dict "variant" "secondary" "label" "Live, html/template") -}}
+{{- ui8kit_render "box" (ui8kit_dict "Class" "flex flex-wrap items-center justify-between gap-2 border-b border-border px-4 py-2" "Children" (site_exec "site_concat2" (ui8kit_dict "A" $title "B" $badge))) -}}
+{{- end -}}
+
+{{- define "site_concat2" -}}{{.A}}{{.B}}{{- end -}}
+{{- define "site_concat3" -}}{{.A}}{{.B}}{{.C}}{{- end -}}
+
+{{- define "site_md_node" -}}
+{{- $n := .Node -}}
+{{- if eq $n.Kind "h1" -}}
+{{- ui8kit_render "text" (ui8kit_dict "Tag" "h1" "Class" "text-3xl font-bold" "Attrs" (ui8kit_dict "id" $n.Text) "Children" (site_exec "site_spans" $n.Spans)) -}}
+{{- else if eq $n.Kind "h2" -}}
+{{- ui8kit_render "text" (ui8kit_dict "Tag" "h2" "Class" "pt-6 text-2xl font-semibold" "Attrs" (ui8kit_dict "id" $n.Text) "Children" (site_exec "site_spans" $n.Spans)) -}}
+{{- else if eq $n.Kind "h3" -}}
+{{- ui8kit_render "text" (ui8kit_dict "Tag" "h3" "Class" "pt-2 text-lg font-semibold" "Attrs" (ui8kit_dict "id" $n.Text) "Children" (site_exec "site_spans" $n.Spans)) -}}
+{{- else if eq $n.Kind "p" -}}
+{{- ui8kit_render "text" (ui8kit_dict "Class" "leading-7 text-muted-foreground" "Children" (site_exec "site_spans" $n.Spans)) -}}
+{{- else if eq $n.Kind "note" -}}
+{{- $ic := af_render "authfly_icon" (ui8kit_dict "name" "info") -}}
+{{- $tx := ui8kit_render "text" (ui8kit_dict "Class" "text-sm" "Children" (site_exec "site_spans" $n.Spans)) -}}
+{{- ui8kit_render "box" (ui8kit_dict "Class" "flex gap-2 rounded bg-muted p-4 text-sm" "Children" (site_exec "site_concat2" (ui8kit_dict "A" $ic "B" $tx))) -}}
+{{- else if or (eq $n.Kind "ul") (eq $n.Kind "ol") -}}
+{{- $tag := "ul" -}}{{- if eq $n.Kind "ol" -}}{{- $tag = "ol" -}}{{- end -}}
+{{- ui8kit_render "box" (ui8kit_dict "Tag" $tag "Class" (site_list_class $n.Kind) "Children" (site_exec "site_list_items" $n.Items)) -}}
+{{- else if eq $n.Kind "code" -}}
+{{- $code := ui8kit_render "text" (ui8kit_dict "Tag" "code" "Children" $n.Text) -}}
+{{- ui8kit_render "text" (ui8kit_dict "Tag" "pre" "Class" "overflow-auto rounded bg-muted p-4 text-sm" "Attrs" (ui8kit_dict "data-lang" $n.Lang) "Children" $code) -}}
+{{- else if eq $n.Kind "preview" -}}
+{{- with index .Previews $n.Text -}}{{- site_exec "site_preview_frame" . -}}{{- end -}}
+{{- end -}}
+{{- end -}}
+
+{{- define "site_list_items" -}}
+{{- range . -}}
+{{- ui8kit_render "box" (ui8kit_dict "Tag" "li" "Class" "leading-7" "Children" (site_exec "site_spans" .)) -}}
+{{- end -}}
+{{- end -}}
+
+{{- define "site_doc_nodes" -}}
+{{- $previews := .Previews -}}
+{{- range .Nodes -}}
+{{- site_exec "site_md_node" (ui8kit_dict "Node" . "Previews" $previews) -}}
+{{- end -}}
+{{- end -}}
+
+{{- define "site_doc_shell" -}}
+{{- $side := ui8kit_render "box" (ui8kit_dict "Class" "order-last md:order-first" "Children" (site_exec "site_sidebar" (ui8kit_dict "Nav" .Nav "Current" .Current))) -}}
+{{- $art := ui8kit_render "box" (ui8kit_dict "Tag" "article" "Class" "flex min-w-0 flex-col gap-4" "Children" .Article) -}}
+{{- $col := ui8kit_render "box" (ui8kit_dict "Class" "min-w-0 md:col-span-3" "Children" $art) -}}
+{{- $grid := ui8kit_render "box" (ui8kit_dict "Class" "grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-4" "Children" (site_exec "site_concat2" (ui8kit_dict "A" $side "B" $col))) -}}
+{{- $main := ui8kit_render "box" (ui8kit_dict "Tag" "main" "Class" "mx-auto w-full max-w-6xl px-4 py-8" "Children" $grid) -}}
+{{- $body := site_exec "site_concat2" (ui8kit_dict "A" (site_exec "site_header" nil) "B" $main) -}}
+{{- site_exec "site_document" (ui8kit_dict "Title" .Title "Children" $body) -}}
+{{- end -}}
+
+{{- define "site_doc_page" -}}
+{{- $art := site_exec "site_doc_nodes" (ui8kit_dict "Nodes" .Nodes "Previews" .Previews) -}}
+{{- site_exec "site_doc_shell" (ui8kit_dict "Title" (af_cat .Page.Title " - Authfly") "Nav" .Nav "Current" .Page.Slug "Article" $art) -}}
+{{- end -}}
+
+{{- define "site_widgets_body" -}}
+{{- range .Intro -}}{{- site_exec "site_md_node" (ui8kit_dict "Node" . "Previews" nil) -}}{{- end -}}
+{{- range .All -}}{{- site_exec "site_preview_frame" . -}}{{- end -}}
+{{- end -}}
+
+{{- define "site_widgets_page" -}}
+{{- $art := site_exec "site_widgets_body" . -}}
+{{- site_exec "site_doc_shell" (ui8kit_dict "Title" "Widgets - Authfly" "Nav" .Nav "Current" .Page.Slug "Article" $art) -}}
+{{- end -}}
+
+{{- define "site_feature" -}}
+{{- $ic := af_render "authfly_icon" (ui8kit_dict "name" .Icon "size" "md") -}}
+{{- $h := ui8kit_render "text" (ui8kit_dict "Class" "font-semibold" "Children" .Head) -}}
+{{- $b := ui8kit_render "text" (ui8kit_dict "Class" "text-sm text-muted-foreground" "Children" .Body) -}}
+{{- af_render "authfly_stack" (ui8kit_dict "gap" "2" "class" "rounded p-6 inset-ring inset-ring-border" "children" (site_exec "site_concat3" (ui8kit_dict "A" $ic "B" $h "C" $b))) -}}
+{{- end -}}
+
+{{- define "site_home_hero_left" -}}
+{{- $badge := af_render "authfly_badge" (ui8kit_dict "variant" "outline" "label" "Self-hosted, Apache-2.0") -}}
+{{- $h1 := ui8kit_render "text" (ui8kit_dict "Tag" "h1" "Class" "text-4xl font-bold" "Children" "Sign-in widgets for every stack") -}}
+{{- $p := ui8kit_render "text" (ui8kit_dict "Class" "text-lg text-muted-foreground" "Children" "Sign-in, sign-up, magic link, password reset, account and consent widgets, built on UI8Kit 3 primitives for nine runtimes with the same DOM. Plain forms: post them to any backend.") -}}
+{{- $cta1 := ui8kit_render "link" (ui8kit_dict "Href" "architecture.html" "Class" "inline-flex h-10 items-center rounded bg-primary px-4 text-sm font-medium text-primary-foreground" "Children" "Get started") -}}
+{{- $cta2 := ui8kit_render "link" (ui8kit_dict "Href" "widgets.html" "Class" "inline-flex h-10 items-center rounded px-4 text-sm font-medium inset-ring inset-ring-border" "Children" "See the widgets") -}}
+{{- $ctas := af_render "authfly_group" (ui8kit_dict "gap" "4" "align" "center" "class" "flex-wrap" "children" (site_exec "site_concat2" (ui8kit_dict "A" $cta1 "B" $cta2))) -}}
+{{- af_render "authfly_stack" (ui8kit_dict "gap" "6" "align" "start" "children" (site_exec "site_concat2" (ui8kit_dict "A" (site_exec "site_concat2" (ui8kit_dict "A" $badge "B" $h1)) "B" (site_exec "site_concat2" (ui8kit_dict "A" $p "B" $ctas))))) -}}
+{{- end -}}
+
+{{- define "site_home_runtimes" -}}
+{{- range . -}}
+{{- $t := ui8kit_render "text" (ui8kit_dict "Tag" "span" "Class" "font-semibold" "Children" .Title) -}}
+{{- $b := ui8kit_render "text" (ui8kit_dict "Tag" "span" "Class" "text-sm text-muted-foreground" "Children" .Blurb) -}}
+{{- ui8kit_render "link" (ui8kit_dict "Href" (af_cat .Slug ".html") "Class" "flex flex-col gap-2 rounded p-4 inset-ring inset-ring-border hover:bg-muted" "Children" (site_exec "site_concat2" (ui8kit_dict "A" $t "B" $b))) -}}
+{{- end -}}
+{{- end -}}
+
+{{- define "site_home_features" -}}
+{{- site_exec "site_feature" (ui8kit_dict "Icon" "file-code" "Head" "Plain HTML forms" "Body" "Every widget is a form with named fields and a documented contract; no client library is needed.") -}}
+{{- site_exec "site_feature" (ui8kit_dict "Icon" "layers" "Head" "One DOM, nine runtimes" "Body" "React, Vue, Svelte, Solid, Web Components, Go html/template, Twig, Latte and Jinja2 widgets, checked by the DOM parity gate.") -}}
+{{- site_exec "site_feature" (ui8kit_dict "Icon" "palette" "Head" "shadcn tokens" "Body" "Light and dark themes from CSS variables, Lucide icons, mobile first.") -}}
+{{- end -}}
+
+{{- define "site_home_page" -}}
+{{- $heroL := site_exec "site_home_hero_left" nil -}}
+{{- $heroR := ui8kit_render "box" (ui8kit_dict "Class" "rounded bg-muted px-4 py-8" "Children" .Hero.Widget) -}}
+{{- $hero := ui8kit_render "box" (ui8kit_dict "Class" "grid grid-cols-1 items-center gap-12 md:grid-cols-2" "Children" (site_exec "site_concat2" (ui8kit_dict "A" $heroL "B" $heroR))) -}}
+{{- $rtTitle := ui8kit_render "text" (ui8kit_dict "Tag" "h2" "Class" "text-2xl font-semibold" "Children" "Pick your runtime") -}}
+{{- $rtGrid := ui8kit_render "box" (ui8kit_dict "Class" "grid grid-cols-2 gap-4 md:grid-cols-4" "Children" (site_exec "site_home_runtimes" .Runtimes)) -}}
+{{- $rtSec := af_render "authfly_stack" (ui8kit_dict "gap" "6" "children" (site_exec "site_concat2" (ui8kit_dict "A" $rtTitle "B" $rtGrid))) -}}
+{{- $feat := ui8kit_render "box" (ui8kit_dict "Class" "grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3" "Children" (site_exec "site_home_features" nil)) -}}
+{{- $main := ui8kit_render "box" (ui8kit_dict "Tag" "main" "Class" "mx-auto flex w-full max-w-6xl flex-col gap-16 px-4 py-12" "Children" (site_exec "site_concat3" (ui8kit_dict "A" $hero "B" $rtSec "C" $feat))) -}}
+{{- $body := site_exec "site_concat2" (ui8kit_dict "A" (site_exec "site_header" nil) "B" $main) -}}
+{{- site_exec "site_document" (ui8kit_dict "Title" "Authfly widgets - sign-in UI for nine runtimes" "Children" $body) -}}
+{{- end -}}

@@ -18,7 +18,7 @@ manifests only point at them.
 | `authfly-lib` | `registry:lib` | skin (recipes + wrappers), Lucide glyph data, widget props, `theme.css` (JS); generated recipe/icon tables + wrappers/extension (Go, PHP, Python) |
 | `authfly-components` | `registry:composite` | Card, Field, Alert, Badge, LucideIcon, layout, shared widget parts |
 | `authfly-sign-in` … `authfly-account` | `registry:block` | one widget + its `.types.ts` (react, vue, svelte, solid, twig, latte, jinja2) |
-| `authfly-widgets` | `registry:block` | webcomponent and templ only: all 6 widgets are one file there (`widgets.ts`, `blocks.templ` + `blocks_templ.go`) |
+| `authfly-widgets` | `registry:block` | webcomponent and htmltemplate: all 6 widgets are grouped in one block item (`widgets.ts`, `authfly_*.html`) |
 | `authfly` | `registry:block` | JS entry `authfly.ts` (webcomponent + `define.ts`), depends on every widget |
 
 Primitives are never copied: each item lists the bricks its files import as **pinned URLs** of
@@ -39,9 +39,8 @@ the installed copy → `tools/parity.py`: 8 × 20/20 with react.
   project root. The smoke moves the 4 files back after `check`; a real app must do the same or map the namespace.
   Composer autoload for `Authfly\*` is not written by the CLI (the item has no `meta.composer`); take it from the
   package `composer.json`.
-- **templ**: Authfly Go files import `github.com/authfly/authkit/packages/ui/templ/...`; the CLI rewrites the module
-  path only for UI8Kit primitives, so the app's `go.mod` module must be that path (or the imports rewritten).
-  `*_templ.go` are shipped pre-generated (templ v0.3.1070).
+- **htmltemplate**: Authfly Go files import `github.com/authfly/authkit/packages/ui/htmltemplate/...`; the CLI rewrites the module
+  path to the consumer's `go.mod` on install. Zero external Go dependencies (stdlib `html/template` only).
 - **Jinja2**: `authfly_jinja` is installed as files; `pip install` / `requirements.txt` are the app's job.
 - **webcomponent**: `ui8kit init --framework webcomponent` needs `UI8KIT_EXPERIMENTAL=webcomponent` and primitives come
   from `@ui8kit/registry@3.3.0` on unpkg; `registry.buildy.tw` has no webcomponent registry.

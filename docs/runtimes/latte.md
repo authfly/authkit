@@ -4,7 +4,7 @@ The Latte widgets live in `packages/ui/latte`: UI8Kit 3 primitives installed by 
 
 ::preview sign-in
 
-The preview is rendered by the templ set; the Latte set renders the same DOM (parity over 20 states, see [Primitives and parity](../codegen.md)).
+The preview is rendered by the Go `html/template` set; the Latte set renders the same DOM (parity over 20 states, see [Primitives and parity](../codegen.md)).
 
 ## Set up
 

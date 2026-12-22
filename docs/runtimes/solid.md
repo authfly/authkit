@@ -4,7 +4,7 @@ The Solid widgets live in `packages/ui/solid`: UI8Kit 3 primitives installed by 
 
 ::preview sign-in
 
-The preview is rendered by the templ set; the Solid set renders the same DOM (parity over 20 states, see [Primitives and parity](../codegen.md)).
+The preview is rendered by the Go `html/template` set; the Solid set renders the same DOM (parity over 20 states, see [Primitives and parity](../codegen.md)).
 
 ## Render a widget
 

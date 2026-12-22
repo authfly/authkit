@@ -4,7 +4,7 @@ The Vue widgets live in `packages/ui/vue`: UI8Kit 3 primitives installed by `npx
 
 ::preview sign-in
 
-The preview is rendered by the templ set; the Vue set renders the same DOM (parity over 20 states, see [Primitives and parity](../codegen.md)).
+The preview is rendered by the Go `html/template` set; the Vue set renders the same DOM (parity over 20 states, see [Primitives and parity](../codegen.md)).
 
 ## Render a widget
 

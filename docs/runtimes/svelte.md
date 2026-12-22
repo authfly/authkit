@@ -4,7 +4,7 @@ The Svelte widgets live in `packages/ui/svelte`: UI8Kit 3 primitives installed b
 
 ::preview sign-in
 
-The preview is rendered by the templ set; the Svelte set renders the same DOM (parity over 20 states, see [Primitives and parity](../codegen.md)).
+The preview is rendered by the Go `html/template` set; the Svelte set renders the same DOM (parity over 20 states, see [Primitives and parity](../codegen.md)).
 
 ## Render a widget
 

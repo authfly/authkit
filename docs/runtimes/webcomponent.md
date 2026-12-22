@@ -4,7 +4,7 @@ The web-component widgets live in `packages/ui/webcomponent`: UI8Kit 3 `*.wc.ts`
 
 ::preview sign-in
 
-The preview is rendered by the templ set; the web components render the same DOM (parity over 20 states, see [Primitives and parity](../codegen.md)).
+The preview is rendered by the Go `html/template` set; the web components render the same DOM (parity over 20 states, see [Primitives and parity](../codegen.md)).
 
 ## Render a widget
 

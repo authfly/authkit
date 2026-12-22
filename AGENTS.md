@@ -18,7 +18,7 @@ Authfly widgets on **UI8Kit 3** primitives. Read this before changing anything u
 - Text always goes through props (escaped); children/`children` HTML is trusted and only built by the middle layer.
 - Field wiring: `aria-describedby` = own ids + `<for>-hint` + `<for>-error` + the form error id (`<id>-error`, on the
   destructive Alert); `aria-invalid="true"` when the field or the form shows an error.
-- Props are identical in all runtimes (React types are the source of truth). templ keeps `any`-typed props.
+- Props are identical in all runtimes (React types are the source of truth). `htmltemplate` keeps `any`-typed props.
 - Parity: render `packages/ui/react/tests/states.json` in your runtime and compare with the React output; 0 diffs.
 - Lint: `bun run lint:px` (`npx ui8px@0.2.5 lint --ignore 'packages/ui/*/tests/out'`); do not loosen `.ui8px/` policy.
 - Markup rule (Tailwind utilities + shadcn tokens, ui8px variants only, 8+4, base CSS for the rest): `.cursor/rules/tailwind-tokens-ui8px.mdc`.
@@ -27,7 +27,6 @@ Authfly widgets on **UI8Kit 3** primitives. Read this before changing anything u
 
 ## Known primitive notes (registry 3.3.0)
 
-- templ: `InputProps.Value` is `*string` (nil = no attribute, `&""` prints `value=""`).
 - Blank optional attributes (`''`/whitespace, `null`/`None`/nil) are omitted in every runtime, `href=""` included;
   only `value` keeps `value=""` (Hidden csrf/token). Attrs/rest win over the primitive's attribute of the same name;
   an unsafe winning URL drops the attribute.

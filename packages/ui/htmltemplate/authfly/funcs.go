@@ -37,7 +37,7 @@ func Render(name string, data any) (template.HTML, error) {
 	return template.HTML(b.String()), nil
 }
 
-// Typed widget renderers (same prop structs as templ, returning template.HTML).
+// Typed widget renderers (returning template.HTML).
 func AuthflySignIn(p AuthflySignInProps) (template.HTML, error)   { return Render("authfly_sign_in", p) }
 func AuthflySignUp(p AuthflySignUpProps) (template.HTML, error)   { return Render("authfly_sign_up", p) }
 func AuthflyRequest(p AuthflyRequestProps) (template.HTML, error) { return Render("authfly_request", p) }

@@ -7,7 +7,7 @@
 #                                  render the 20 states from the installed copy; parity with react (tools/parity.py).
 set -euo pipefail
 root=$(cd "$(dirname "$0")/.." && pwd); cd "$root"
-RT=(react vue svelte solid webcomponent templ htmltemplate twig latte jinja2)
+RT=(react vue svelte solid webcomponent htmltemplate twig latte jinja2)
 CLI=(npx --yes ui8kit@3.7.3)
 export UI8KIT_EXPERIMENTAL=webcomponent
 P=3.3.0; R=packages/registry; U=packages/ui
@@ -49,7 +49,6 @@ done
 S=$T/ui/react/tests/states.json
 (cd $T/ui/react && bun tests/render.tsx "$out/react" >/dev/null)
 for r in vue svelte solid webcomponent; do (cd $T/ui/$r && bun tests/render.ts "$out/$r" >/dev/null); done
-(cd $T/ui/templ && go run ./tools/render "$S" "$out/templ" >/dev/null)
 (cd $T/ui/htmltemplate && go run ./tools/render "$S" "$out/htmltemplate" >/dev/null)
 for r in twig latte; do (cd $T/ui/$r && php tools/render.php "$S" "$out/$r" >/dev/null); done
 (cd $T/ui/jinja2 && python3 tools/render.py "$S" "$out/jinja2" >/dev/null)

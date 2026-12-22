@@ -4,7 +4,7 @@ The Twig widgets live in `packages/ui/twig`: UI8Kit 3 primitives installed by `n
 
 ::preview sign-in
 
-The preview is rendered by the templ set; the Twig set renders the same DOM (parity over 20 states, see [Primitives and parity](../codegen.md)).
+The preview is rendered by the Go `html/template` set; the Twig set renders the same DOM (parity over 20 states, see [Primitives and parity](../codegen.md)).
 
 ## Set up
 
